@@ -3,7 +3,7 @@ int main()
 {
     int n, square;
     printf("Enter a number : ");
-    scanf("%lld", &n);
+    scanf("%d", &n);
     square = n * n;
     int rem = square % 10;
     int rem1 = n % 10;
